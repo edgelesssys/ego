@@ -77,7 +77,6 @@ set (EGO_ENCLAVE_LIB
   openenclave::oehostresolver
   openenclave::oehostsock
   openenclave::ertlibc
-  openenclave::ertttls
   -Wl,--whole-archive
   openenclave::oelibc
   -Wl,--no-whole-archive

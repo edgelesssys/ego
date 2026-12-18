@@ -151,7 +151,6 @@ int emain()
     _log_verbose("invoking premain");
     ert_ego_premain(&_argc, &_argv, _envc, _envp, payload_data.c_str());
     _log_verbose("premain done");
-    ert_init_ttls(getenv("MARBLE_TTLS_CONFIG"));
 
     _set_concurrency_limits();
 
