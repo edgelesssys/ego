@@ -90,7 +90,7 @@ func CreateAttestationServerTLSConfig(hashPublicKey func(pub any) ([]byte, error
 		NotAfter:     time.Now().AddDate(1, 0, 0),
 	}
 
-	priv, err := ecdsa.GenerateKey(elliptic.P256(), rand.Reader)
+	priv, err := ecdsa.GenerateKey(elliptic.P384(), rand.Reader)
 	if err != nil {
 		return nil, err
 	}
